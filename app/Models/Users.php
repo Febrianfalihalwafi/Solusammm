@@ -8,7 +8,7 @@ class Users extends Model
 {
     protected $table            = 'users';
     protected $primaryKey       = 'id';
-    protected $allowedFields = ['kode_user', 'username', 'email', 'password', 'role', 'status', 'last_login'];
+    protected $allowedFields = ['kode_user', 'username', 'email', 'password', 'google_id', 'role', 'status', 'last_login'];
 
     // Dates
     protected $useTimestamps = true;

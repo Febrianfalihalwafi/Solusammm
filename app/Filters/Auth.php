@@ -25,7 +25,7 @@ class Auth implements FilterInterface
      */
     public function before(RequestInterface $request, $arguments = null)
     {
-        if (!session()->get('isLogged')) {
+        if (!session()->get('isLoggedIn')) {
             return redirect()->to('/')->with('error', 'Silakan login terlebih dahulu');
         }
     }

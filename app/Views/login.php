@@ -51,7 +51,7 @@
         <form action="<?= base_url('login') ?>" method="POST" class="needs-validation" novalidate>
             <div class="mb-3">
                 <label class="form-label small">Username/Email</label>
-                <input type="text" class="form-control form-control-sm" name="username" placeholder="Masukkan username atau email" required value="<?= old('username') ?>">
+                <input type="text" class="form-control form-control-sm" name="username" placeholder="Masukkan username atau email" required>
             </div>
 
             <div class="mb-3">
@@ -63,11 +63,27 @@
                     </button>
                 </div>
             </div>
+            <p class="text-end mb-3">
+                <a href="<?= base_url('forgot-password'); ?>" class="small text-muted text-decoration-none">Lupa Password?</a>
+            </p>
 
             <button type="submit" class="btn btn-success w-100 fw-semibold">
                 Login
             </button>
         </form>
+
+        <!-- Tombol Login Google -->
+        <a href="<?= base_url('auth/google'); ?>" 
+        class="w-100 mt-3 d-flex align-items-center justify-content-center"
+        style="background-color: #fff; border: 1px solid #ccc; border-radius: 6px; text-decoration: none; padding: 8px;">
+        
+        <!-- Logo Google -->
+         <img src="https://developers.google.com/identity/images/g-logo.png" 
+         alt="Google Logo" width="20" class="me-2">
+         
+         <!-- Teks -->
+          <span style="color: #555; font-weight: 500;">Login dengan Google</span>
+        </a>
 
         <!-- Daftar -->
         <div class="text-center mt-4">

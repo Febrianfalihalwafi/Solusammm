@@ -42,7 +42,7 @@
                 <input type="text" class="form-control" name="username" placeholder="Masukkan username"
                     value="<?= old('username') ?>">
             </div>
-
+                        
             <div class="mb-3">
                 <label class="form-label">Email</label>
                 <input type="email" class="form-control" name="email" placeholder="Masukkan email"
@@ -94,6 +94,19 @@
             </div>
 
             <button type="submit" class="btn btn-success w-100">Daftar</button>
+            <!-- Tombol Daftar Google -->
+<a href="<?= base_url('auth/google'); ?>" 
+class="w-100 mt-3 d-flex align-items-center justify-content-center"
+style="background-color: #fff; border: 1px solid #ccc; border-radius: 6px; text-decoration: none; padding: 8px;">
+
+    <!-- Logo Google -->
+    <img src="https://developers.google.com/identity/images/g-logo.png" 
+    alt="Google Logo" width="20" class="me-2">
+    
+    <!-- Teks -->
+    <span style="color: #555; font-weight: 500;">Daftar dengan Google</span>
+</a>
+       
         </form>
 
         <!-- Sudah punya akun -->

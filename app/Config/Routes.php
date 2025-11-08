@@ -6,10 +6,20 @@ use CodeIgniter\Router\RouteCollection;
  * @var RouteCollection $routes
  */
 $routes->get('/', 'LoginController::index');
+$routes->get('login', 'LoginController::index');
 $routes->post('login', 'LoginController::attempLogin');
 $routes->get('logout', 'LoginController::logout');
 $routes->get('daftar', 'DaftarController::index');
 $routes->post('register', 'DaftarController::register');
+
+$routes->get('forgot-password', 'ForgotPasswordController::index');
+$routes->post('forgot-password/send', 'ForgotPasswordController::sendResetLink');
+$routes->get('reset-password/(:any)', 'ForgotPasswordController::resetPassword/$1');
+$routes->post('reset-password/update', 'ForgotPasswordController::updatePassword');
+
+// Google Login
+$routes->get('auth/google', 'AuthController::redirectToGoogle');
+$routes->get('auth/google/callback', 'AuthController::handleGoogleCallback');
 
 
 $routes->get('dashboard', 'Dashboard::index', ['filter' => 'auth']);
